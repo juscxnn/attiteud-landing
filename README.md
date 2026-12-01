@@ -4,7 +4,7 @@
 
 Attiteud is an independent technology company.
 
-The site is one fixed light-blue screen: a small teardrop-spoked asterisk and serif `A.` mark, the company name, the slogan, and a single email link. Several hand-drawn clouds drift across the background at different speeds. The landing is visible immediately; there is no entrance animation, scrolling, navigation, or JavaScript. The page is plain HTML and CSS, built with Vite.
+The site is one fixed light-blue screen: a small teardrop-spoked asterisk and serif `A.` mark, the company name, the slogan, and a single email link. Four hand-drawn cloud shapes drift across the background at different depths and speeds, leaving a calm clearing behind the name. A faint paper grain sits over the whole page. The landing is visible immediately; there is no entrance animation, scrolling, navigation, or JavaScript. The page is plain HTML and CSS, built with Vite.
 
 ## Stack
 
@@ -36,7 +36,7 @@ Check at 1440×900, 1024×768, 768×1024, 390×844, 375×667, 320×568, and 844�
 
 ```text
 index.html        The title page
-styles.css        Sky palette, drifting clouds, typography and responsive fit
+styles.css        Sky palette, hand-drawn clouds, typography and responsive fit
 public/
   favicon.png     The asterisk mark, transparent
   fonts/          Newsreader roman, italic and license
